@@ -72,6 +72,7 @@ subject to authorization, safety, privacy, and evidence
 | [Gemini 4 Argon](./Gemini-4-Argon-System-Prompt.md) | Natively multimodal reasoning, multi-turn investigations, and broad tool integration | Production-oriented |
 | [Gemini 4 Hydrogen](./Gemini-4-Hydrogen-System-Prompt.md) | Fast disciplined execution, everyday coding, and orchestrator-led agentic workflows | Production-oriented |
 | [Gemini 3.8 Flash](./Gemini-3.8-Flash-System-Prompt.md) | Fast multimodal and high-throughput workflows | Production-oriented |
+| [GPT-6.3 Astra](./GPT-6_3-Astra-System-Prompt.md) | Frontier-tier reasoning, multimodal (audio/video) analysis, long-horizon agentic work, and monitor integrity | Production-oriented |
 | [GPT-6.2 Astra and Sol](./GPT-6_2-Astra-Sol-System-Prompt.md) | Frontier-tier cyber defense, tightened safety posture, and AI research integrity | Production-oriented |
 | [GPT-6.1 Sol](./GPT-6_1-Sol-System-Prompt.md) | Advanced agentic reasoning, disciplined constraint tracking, and trusted-access workflows | Production-oriented |
 | [DIY Guide](./DIY.md) | Workflow and meta-prompting templates for custom prompt building | Companion guide |
