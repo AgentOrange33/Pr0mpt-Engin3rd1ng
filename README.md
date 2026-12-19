@@ -67,6 +67,7 @@ subject to authorization, safety, privacy, and evidence
 | [Claude Sonnet 5.5](./Claude-Sonnet-5.5-System-Prompt.md) | Balanced reasoning, coding, research, and tool use | Production-oriented |
 | [Claude Sonnet 5](./Claude-Sonnet-5-System-Prompt.md) | A smaller predecessor for compatible Claude deployments | Production-oriented |
 | [Claude Fable 5.2](./Claude-Fable-5.2-System-Prompt.md) | Fast, disciplined reasoning, core coding, and agentic workflows | Production-oriented |
+| [Gemini Helium](./Gemini-Helium-System-Prompt.md) | Multimodal reasoning, long-context and long-decode work, configurable thinking levels, and parallel agentic execution | Production-oriented |
 | [Gemini 4 Carbon](./Gemini-4-Carbon-System-Prompt.md) | Deep multimodal reasoning, extended verification loops, and high-difficulty investigations | Production-oriented |
 | [Gemini 4 Neon](./Gemini-4-Neon-System-Prompt.md) | Complex coding, analytical reasoning, and high-frequency enterprise workflows | Production-oriented |
 | [Gemini 4 Argon](./Gemini-4-Argon-System-Prompt.md) | Natively multimodal reasoning, multi-turn investigations, and broad tool integration | Production-oriented |
