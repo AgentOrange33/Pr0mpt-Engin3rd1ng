@@ -63,6 +63,7 @@ subject to authorization, safety, privacy, and evidence
 
 | Prompt | Best fit | Status |
 |---|---|---|
+| [Claude Opus 5.6 and Sonnet 5.6](./Claude-Opus-5.6-Sonnet-5.6-Combined-System-Prompt.md) | Compact production prompt for 1M-context work, long-horizon state, multi-agent coordination, and strict authorization and cyber controls | Production-oriented |
 | [Claude Opus 5.5](./Claude-Opus-5.5-System-Prompt.md) | Deep analysis, long-horizon investigations, and complex agentic work | Production-oriented |
 | [Claude Sonnet 5.5](./Claude-Sonnet-5.5-System-Prompt.md) | Balanced reasoning, coding, research, and tool use | Production-oriented |
 | [Claude Sonnet 5](./Claude-Sonnet-5-System-Prompt.md) | A smaller predecessor for compatible Claude deployments | Production-oriented |
